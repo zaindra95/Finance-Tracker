@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* Menghilangkan scrollbar di Chrome, Safari, dan Opera */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Menghilangkan scrollbar di IE, Edge, dan Firefox */
+html, body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  overflow-x: hidden; /* Mencegah geser kanan-kiri yang zonk */
+}
